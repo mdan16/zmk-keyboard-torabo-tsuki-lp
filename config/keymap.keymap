@@ -10,15 +10,11 @@
     combos {
         compatible = "zmk,combos";
 
-        bt_clear {
-            bindings = <&bt BT_CLR>;
-            key-positions = <28 29>;
-            layers = <2>;
-        };
-
         mouse_scroll {
             bindings = <&mo 4>;
-            key-positions = <28 29>;
+            key-positions = <29 30>;
+            slow-release;
+            timeout-ms = <100>;
         };
 
         esc {
