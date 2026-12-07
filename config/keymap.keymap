@@ -17,6 +17,13 @@
             timeout-ms = <100>;
         };
 
+        mouse_scroll_upper {
+            bindings = <&mo 4>;
+            key-positions = <17 18>;
+            slow-release;
+            timeout-ms = <100>;
+        };
+
         esc {
             bindings = <&kp ESC>;
             key-positions = <0 1>;
