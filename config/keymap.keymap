@@ -21,6 +21,11 @@
             bindings = <&kp ESC>;
             key-positions = <0 1>;
         };
+
+        bspc {
+            bindings = <&kp BSPC>;
+            key-positions = <18 19>;
+        };
     };
 
     behaviors {
