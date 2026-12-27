@@ -22,6 +22,7 @@
             key-positions = <17 18>;
             slow-release;
             timeout-ms = <100>;
+            require-prior-idle-ms = <150>;
         };
 
         esc {
